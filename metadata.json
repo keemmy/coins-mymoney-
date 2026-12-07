@@ -1,0 +1,6 @@
+{
+  "name": "MYMONEY",
+  "description": "Personal finance tracker and calendar planner with Google Sign-In and isolated cloud storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

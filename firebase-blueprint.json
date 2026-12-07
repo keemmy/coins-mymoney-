@@ -1,0 +1,63 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Authenticated Google user profile metadata isolated per user.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Firebase Auth UID matching the document ID." },
+        "email": { "type": "string", "description": "Authenticated Gmail address." },
+        "displayName": { "type": "string", "description": "Google account display name." },
+        "photoUrl": { "type": "string", "description": "Google account avatar URL." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server timestamp (FieldValue.serverTimestamp())." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Server timestamp (FieldValue.serverTimestamp())." }
+      },
+      "required": ["userId", "email", "createdAt", "updatedAt"]
+    },
+    "Transaction": {
+      "title": "Transaction",
+      "description": "Personal income or expense entry belonging exclusively to a single user.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Owner Firebase Auth UID." },
+        "type": { "type": "string", "enum": ["income", "expense"], "description": "Transaction direction." },
+        "category": { "type": "string", "description": "Category label in Thai." },
+        "note": { "type": "string", "description": "Transaction title or note." },
+        "amount": { "type": "number", "description": "Positive monetary amount in THB." },
+        "dateStr": { "type": "string", "description": "ISO date YYYY-MM-DD." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server timestamp (FieldValue.serverTimestamp())." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Server timestamp (FieldValue.serverTimestamp())." }
+      },
+      "required": ["userId", "type", "category", "note", "amount", "dateStr", "createdAt", "updatedAt"]
+    },
+    "FinancialPlan": {
+      "title": "FinancialPlan",
+      "description": "Scheduled financial goal or planned expense/saving item on a calendar date.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Owner Firebase Auth UID." },
+        "dateStr": { "type": "string", "description": "Planned date in YYYY-MM-DD." },
+        "title": { "type": "string", "description": "Plan item title." },
+        "amount": { "type": "number", "description": "Estimated monetary amount in THB." },
+        "completed": { "type": "boolean", "description": "Completion flag." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server timestamp (FieldValue.serverTimestamp())." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Server timestamp (FieldValue.serverTimestamp())." }
+      },
+      "required": ["userId", "dateStr", "title", "amount", "completed", "createdAt", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Private user profile document scoped by Firebase Auth UID."
+    },
+    "/users/{userId}/transactions/{transactionId}": {
+      "schema": { "$ref": "#/entities/Transaction" },
+      "description": "User's private income and expense records."
+    },
+    "/users/{userId}/plans/{planId}": {
+      "schema": { "$ref": "#/entities/FinancialPlan" },
+      "description": "User's private calendar financial planning items."
+    }
+  }
+}

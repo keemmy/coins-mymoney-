@@ -1,0 +1,65 @@
+<resources>
+    <string name="app_name">MYMONEY</string>
+    <string name="app_subtitle">Coins &amp; Planner</string>
+    <string name="tagline">Plan • Save • Grow</string>
+    <string name="greeting_title">สวัสดีครับ / Hello!</string>
+    <string name="greeting_subtitle">จัดการการเงินของคุณให้เป็นเรื่องง่ายและสนุกขึ้น</string>
+    <string name="sync_status_ready">ซิงค์ข้อมูลส่วนตัวกับคลาวด์แล้ว</string>
+
+    <string name="auth_title">MYMONEY Coins</string>
+    <string name="auth_subtitle">แอปจัดการการเงินส่วนตัวและวางแผนการออม</string>
+    <string name="auth_isolation_note">เข้าสู่ระบบด้วย Google (Gmail) เพื่อบันทึกข้อมูลส่วนตัวของคุณโดยเฉพาะ เริ่มต้นใช้งานด้วยพื้นที่สะอาด ไม่มีข้อมูลของผู้อื่นปะปน</string>
+    <string name="sign_in_with_google">เข้าสู่ระบบด้วย Google (Gmail)</string>
+    <string name="signing_in">กำลังเข้าสู่ระบบ…</string>
+    <string name="sign_out">ออกจากระบบ</string>
+    <string name="sign_out_confirm_title">ออกจากระบบ</string>
+    <string name="sign_out_confirm_message">คุณต้องการออกจากระบบบัญชี Gmail นี้ใช่หรือไม่? ข้อมูลของคุณยังคงถูกเก็บรักษาไว้อย่างปลอดภัย</string>
+
+    <string name="nav_dashboard">บันทึกรายรับรายจ่าย</string>
+    <string name="nav_planner">วางแผนการเงิน</string>
+
+    <string name="type_income">เพิ่มรายรับ</string>
+    <string name="type_expense">ลงยอดเงิน (จ่าย)</string>
+    <string name="banner_income_title">เพิ่มรายรับ / Add Income</string>
+    <string name="banner_income_desc">บันทึกรายรับ เช่น เงินเดือน โบนัส หรือรายได้อื่นๆ</string>
+    <string name="banner_expense_title">ลงยอดเงิน (รายจ่าย) / Add Expense</string>
+    <string name="banner_expense_desc">บันทึกรายจ่าย เช่น ค่าอาหาร ค่าเดินทาง ค่าหอพัก</string>
+
+    <string name="amount_label">จำนวนเงิน (บาท)</string>
+    <string name="calc_hint">กดปุ่มคำนวณด้านล่างได้เลย</string>
+    <string name="note_label">ชื่อรายการ (ไม่ระบุได้)</string>
+    <string name="note_placeholder">เช่น เงินเดือน, ค่าอาหารเย็น</string>
+    <string name="category_label">หมวดหมู่</string>
+    <string name="save_transaction">บันทึกรายการ</string>
+
+    <string name="summary_income">รายรับรวม</string>
+    <string name="summary_expense">รายจ่ายรวม</string>
+    <string name="summary_balance">คงเหลือ</string>
+    <string name="chart_title">สรุปยอดการเงิน / Summary</string>
+    <string name="chart_expense">รายจ่าย</string>
+    <string name="chart_income">รายรับ</string>
+    <string name="chart_empty">ยังไม่มีข้อมูลในหมวดนี้</string>
+
+    <string name="recent_transactions">ประวัติการบันทึกล่าสุด</string>
+    <string name="clear_all">ล้างทั้งหมด</string>
+    <string name="clear_all_confirm_title">ล้างประวัติทั้งหมด</string>
+    <string name="clear_all_confirm_message">ต้องการลบรายการบันทึกรายรับรายจ่ายทั้งหมดของคุณใช่หรือไม่?</string>
+    <string name="empty_transactions">ยังไม่มีรายการบันทึก เริ่มบันทึกได้เลย!</string>
+
+    <string name="planner_calendar_title">ปฏิทินวางแผนการเงิน</string>
+    <string name="planner_add_title">เพิ่มรายการวางแผน</string>
+    <string name="planner_selected_date_prefix">วันที่เลือก:</string>
+    <string name="planner_title_label">ชื่อรายการเป้าหมาย / วางแผน</string>
+    <string name="planner_title_placeholder">เช่น ออมเงินซื้อโทรศัพท์, จ่ายค่าไฟ</string>
+    <string name="planner_amount_label">ยอดเงินประมาณการ (บาท)</string>
+    <string name="planner_save_button">บันทึกการวางแผนลงวันที่เลือก</string>
+    <string name="planner_items_title">รายการแผนงานในวันที่เลือก</string>
+    <string name="planner_empty_items">ไม่มีรายการวางแผนในวันนี้ กดเพิ่มด้านบนได้เลย!</string>
+
+    <string name="action_confirm">ตกลง</string>
+    <string name="action_cancel">ยกเลิก</string>
+    <string name="action_delete">ลบ</string>
+    <string name="error_invalid_amount">กรุณาระบุจำนวนเงินที่มากกว่า 0 บาท</string>
+    <string name="error_empty_plan_title">กรุณาระบุชื่อรายการเป้าหมายทางการเงินของคุณ</string>
+    <string name="error_invalid_calc">รูปแบบตัวเลขไม่ถูกต้อง กรุณาตรวจสอบอีกครั้ง</string>
+</resources>
